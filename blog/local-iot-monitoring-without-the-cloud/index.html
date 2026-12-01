@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local IoT Monitoring Without the Cloud: Practical Guide</title>
+  <meta name="description" content="Local IoT monitoring without the cloud keeps working when the internet drops. Plan the receiver, local logging, radio range and power for a system you own.">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" type="image/svg+xml" href="/shield-mark.svg">
+  <link rel="canonical" href="https://aegisequity.ca/blog/local-iot-monitoring-without-the-cloud/">
+  <link rel="alternate" type="application/rss+xml" title="Aegis Engineered Solutions blog" href="/blog/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://aegisequity.ca/blog/local-iot-monitoring-without-the-cloud/">
+  <meta property="og:title" content="Local IoT Monitoring Without the Cloud: Practical Guide">
+  <meta property="og:description" content="Local IoT monitoring without the cloud keeps working when the internet drops. Plan the receiver, local logging, radio range and power for a system you own.">
+  <meta property="og:image" content="https://aegisequity.ca/logo.png">
+  <meta property="article:published_time" content="2026-12-01">
+  <meta property="article:modified_time" content="2026-12-01">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://aegisequity.ca/blog/local-iot-monitoring-without-the-cloud/#article", "headline": "How to Build Local IoT Monitoring That Works Without the Cloud", "description": "Local IoT monitoring without the cloud keeps working when the internet drops. Plan the receiver, local logging, radio range and power for a system you own.", "url": "https://aegisequity.ca/blog/local-iot-monitoring-without-the-cloud/", "mainEntityOfPage": "https://aegisequity.ca/blog/local-iot-monitoring-without-the-cloud/", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "image": ["https://aegisequity.ca/logo.png"], "keywords": "local IoT monitoring without the cloud", "author": {"@type": "Organization", "name": "Aegis Engineered Solutions", "url": "https://aegisequity.ca/"}, "publisher": {"@type": "Organization", "name": "Aegis Equity Corp.", "url": "https://aegisequity.ca/", "logo": {"@type": "ImageObject", "url": "https://aegisequity.ca/logo.png"}}, "inLanguage": "en-CA", "isPartOf": {"@id": "https://aegisequity.ca/blog/#blog"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aegisequity.ca/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://aegisequity.ca/blog/"}, {"@type": "ListItem", "position": 3, "name": "How to Build Local IoT Monitoring That Works Without the Cloud", "item": "https://aegisequity.ca/blog/local-iot-monitoring-without-the-cloud/"}]}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">
+      <img src="/shield-mark.svg" alt="" class="brand-mark">
+      <span>Aegis</span>
+      <small>engineered solutions</small>
+    </a>
+    <nav class="nav">
+      <a href="/#systems">Systems</a>
+      <a href="/#work">Work</a>
+      <a href="/#process">Process</a>
+      <a href="/zack/">Portfolio</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <a class="status-pill" href="/#contact">
+      <span></span>
+      build queue open
+    </a>
+  </header>
+
+  <main class="blog-main">
+    <article class="post">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a><span aria-hidden="true">/</span><span>How to Build Local IoT Monitoring That Works Without the Cloud</span></nav>
+      <header class="post-head"><p class="eyebrow">IoT and local devices</p><h1>How to Build Local IoT Monitoring That Works Without the Cloud</h1><p class="post-meta">By Aegis Engineered Solutions · <time datetime="2026-12-01">December 1, 2026</time> · 5 min read</p><p class="lede">Keep every reading on your own property with a local receiver, honest range tests and winter-sized power. A practical guide to monitoring without the cloud.</p></header>
+      <div class="post-layout"><div class="post-body"><p>Local IoT monitoring without the cloud means your sensors keep reporting to equipment on your own property even when the internet does not. No outside server in the middle, no subscription keeping your readings hostage, no outage at a distant data centre blinding you to what is happening on site. This guide walks through planning that kind of system so a technical owner can build or commission it with confidence.</p>
+<p>Aegis Engineered Solutions builds local monitoring, sensor nodes, repeaters, microcontrollers and weather-ready enclosures for problems off the shelf products do not solve. Every project starts as a written scope before paid work, not a guess, and each build ends with a tested handoff: the thing, the files, notes and a support path.</p>
+<h2 id="decide">Decide what stays local first</h2>
+<p>List the questions your system must answer before choosing any hardware. Is the gate open. Did the pump run today. What is the minimum overnight temperature in the barn. Each reading earns its place by changing a decision, and each decision sets how fresh the reading must be. A frozen pipe warning matters within the hour. A weekly rainfall total can arrive a day late with no harm.</p>
+<p>Freshness decides how often each node wakes, transmits and sleeps, which in turn decides battery size and panel size. Write the list down and drop every reading nobody can name a decision for. Five readings with owners beat twenty readings with viewers, and a short list keeps the local receiver simple enough to reason about in the field.</p>
+<h2 id="receiver">Put a receiver you own at the centre</h2>
+<p>The pattern is simple: sensors report to a small receiver in the house or shop, the receiver stores the readings with timestamps, and a local dashboard shows the current value of each reading. A monitoring panel that lives on your own network answers a few useful questions without making you hunt through separate apps, and it keeps working through an uplink outage instead of losing the interesting week.</p>
+<p>Keep the receiver as ordinary as the field hardware. It should show every reading, flag any sensor that has gone quiet, and hold enough history to compare this week with last month. Silence is itself a reading: a node that stops reporting may have a dead battery, a shifted antenna or a chewed cable, and the receiver should make that obvious within a day. Cloud access, if you want it later, becomes a copy of the local record rather than the only record.</p>
+<h2 id="range">Test radio range on foot</h2>
+<p>Trees, barns, hills and metal roofs shrink radio range far below the number on the box, so test the actual paths before mounting anything. Carry two nodes along each planned link, watch which packets arrive, and move the endpoints until the link is boring and repeatable. Meshtastic nodes and similar small radios each need a defined job, and repeaters belong at the high points the walk test proves, not the ones a map suggests.</p>
+<p>An illustrative example with round numbers shows the idea. Suppose the workshop sits about 400 metres from the house with a metal roof between them, and the direct test drops roughly half its packets. The plan puts a repeater on a shed about halfway along with a clear view both ways, and the retest shows nearly every packet arriving. Round numbers only; your distances and obstructions replace them. The habit transfers: test, place, retest, then mount.</p>
+<h2 id="power">Power each node for the worst month</h2>
+<p>Size power for December and January, not June. Short days, low sun angles and snow on the panel all cut charging at once, while cold shortens each battery charge. Device level solar with trickle charging covers most local nodes: a small panel, a charge controller, and a battery sized to ride through a run of grey days. Face the panel toward the open sky it actually sees in winter and mount it steep enough that snow slides off.</p>
+<p>Keep the power path simple: one panel, one controller, one battery, one load, with cable entries facing down and connectors you can check with gloves on. Log how each node behaves through its first cold snap: morning voltage, whether it transmitted on schedule, and how long the battery took to recover. A node that survives its first grey week without attention is a node you can trust.</p>
+<h2 id="enclosures">House the field hardware for weather</h2>
+<p>Outdoor electronics fail for boring reasons: water finds the cable entry, sun softens the plastic, or condensation pools where the board sits. Every one of these is preventable at the design stage. Mount enclosures with entries facing down, leave a drip loop in each cable, and stand the board off the enclosure floor so minor condensation drains past it. Vent the box so daily temperature swings do not pump moisture inside.</p>
+<p>Plan one visit per node per season for cleaning, tightening and a look at the enclosure seals. Custom builds from Aegis go through two physical iterations by default: measure, model, print, adjust, repeat until the part fits the actual object. Send photos of each mounting spot with rough measurements and the enclosure will fit the first time instead of the third.</p>
+<h2 id="what-to-send">What to send to start</h2>
+<p>Aegis Engineered Solutions plans local monitoring, sensor nodes, repeaters and weather-ready enclosures, plus maker style builds that combine hardware, software, power, fabrication and installation planning, with local setup in Durham Region and the Kawarthas. Grid connected or mains electrical work is handled by a licensed electrician; Aegis designs and plans around it.</p>
+<p>To start, send photos of the property and the spots each sensor would sit, rough distances between them, what you want each reading to decide, what you have tried, what it connects to and what success looks like. Start with a brief overview of the problem; examples and technical details can follow after first contact. Reach out by <a href="mailto:admin@aegisequity.ca">email</a> or call <a href="tel:+17053413980">(705) 341-3980</a>.</p>
+</div><div class="post-side"><nav class="post-contents" aria-label="In this note"><p class="eyebrow">in this note</p><ul><li><a href="#decide">Decide what stays local first</a></li><li><a href="#receiver">Put a receiver you own at the centre</a></li><li><a href="#range">Test radio range on foot</a></li><li><a href="#power">Power each node for the worst month</a></li><li><a href="#enclosures">House the field hardware for weather</a></li><li><a href="#what-to-send">What to send to start</a></li></ul></nav><aside class="post-cta"><p class="eyebrow">start</p><h2>Have a problem like this?</h2><p>Start with a brief overview of the problem. We can discuss photos and technical details after first contact.</p><a class="btn primary" href="/#contact">Describe the problem</a><a class="btn secondary" href="/#systems">See the systems</a></aside></div></div>
+      <p class="post-back"><a class="post-link" href="/blog/">← all notes</a></p>
+    </article>
+  </main>
+</body>
+</html>
